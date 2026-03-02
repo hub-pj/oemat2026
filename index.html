@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OEMAT - Consulta de Missões (V1/V2/V3)</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>OEMAT – Consulta de Missões (V1, V2 e V3)</h1>
+
+    <div class="controls">
+      <div class="field">
+        <label for="volume">Volume</label>
+        <select id="volume">
+          <option value="">Selecione</option>
+          <option value="V1">V1 (Volume 1)</option>
+          <option value="V2">V2 (Volume 2)</option>
+          <option value="V3">V3 (Volume 3)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="missao">Missão</label>
+        <select id="missao">
+          <option value="">Selecione</option>
+        </select>
+      </div>
+
+      <div class="actions">
+        <button id="btnBuscar" type="button">Buscar</button>
+        <button id="btnCopiar" class="secondary" type="button">Copiar</button>
+      </div>
+    </div>
+
+    <div class="result-wrap">
+      <pre id="resultado">Selecione um volume e uma missão e clique em “Buscar”.</pre>
+    </div>
+
+    <div class="hint">
+      Dica: você pode mudar a missão e apertar Enter para buscar rapidamente.
+    </div>
+  </div>
+
+  <div class="footer">Feito para uso offline. Abra este arquivo no navegador.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
